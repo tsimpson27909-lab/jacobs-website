@@ -73,7 +73,7 @@ function renderHeader() {
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html" aria-label="${SITE.legalName} home">
-        <img src="images/logo.jpg" alt="Jacobs Equipment and Supplies Inc. logo" width="111" height="68">
+        <img src="logo.jpg" alt="Jacobs Equipment and Supplies Inc. logo" width="111" height="68">
         <span class="brand__text">
           <span class="brand__name">Jacobs</span>
           <span class="brand__sub">Equipment and Supplies Inc.</span>
@@ -97,7 +97,7 @@ function renderFooter() {
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a class="footer-logo" href="index.html"><img src="images/logo.jpg" alt="Jacobs Equipment and Supplies Inc. logo" width="150" height="92"></a>
+          <a class="footer-logo" href="index.html"><img src="logo.jpg" alt="Jacobs Equipment and Supplies Inc. logo" width="150" height="92"></a>
           <p><strong style="color:#fff">${SITE.legalName}</strong></p>
           <p>${SITE.legalName} is a professional intermodal transportation company specializing in the safe, reliable, and efficient hauling of international import and export shipping containers from maritime ports to regional and inland destinations.</p>
           ${socials ? `<div class="socials">${socials}</div>` : ""}
