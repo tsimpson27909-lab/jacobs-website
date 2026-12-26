@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply to Drive | Jacobs Equipment and Supplies Inc.</title>
+  <meta name="description" content="Now hiring CDL-A drivers and owner-operators at Jacobs Equipment and Supplies Inc. See pay, home time, requirements and apply online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/logo.jpg">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main>
+  <!-- REQUIREMENTS -->
+  <section class="section" id="requirements">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Qualifications</span>
+        <h2>Driver Requirements</h2>
+        <ul class="checklist">
+          <li>Valid Class A CDL</li>
+          <li>Minimum 2 years verifiable experience</li>
+          <li>Minimum age: 18 years</li>
+          <li>TWIC card (for port work)</li>
+          <li>Pass DOT physical and drug screen</li>
+        </ul>
+      </div>
+      <div class="split__media">
+        <img src="images/truck-white-cascadia.jpg" alt="White Freightliner Cascadia in the yard" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATION -->
+  <section class="section section--cream" id="apply">
+    <div class="container" style="max-width:860px">
+      <div class="section-head center">
+        <span class="eyebrow">Apply</span>
+        <h2>Driver Application</h2>
+        <p class="lead">Step 1 of 2: tell us about yourself. Step 2: finish your application on Tenstreet.</p>
+      </div>
+      <form class="form-wrap" id="driver-form" novalidate>
+        <ol class="steps-bar" aria-label="Application steps">
+          <li class="on"><span>1</span>Your Info</li>
+          <li><span>2</span>Tenstreet Application</li>
+        </ol>
+        <fieldset>
+          <legend>Personal Information</legend>
+          <div class="form-grid">
+            <div><label for="d-first">First name <span class="req">*</span></label><input id="d-first" name="first_name" required autocomplete="given-name"></div>
+            <div><label for="d-last">Last name <span class="req">*</span></label><input id="d-last" name="last_name" required autocomplete="family-name"></div>
+            <div><label for="d-email">Email <span class="req">*</span></label><input id="d-email" name="email" type="email" required autocomplete="email"></div>
+            <div><label for="d-phone">Phone number <span class="req">*</span></label><input id="d-phone" name="phone" type="tel" required autocomplete="tel" placeholder="(000) 000-0000"></div>
+            <div><label for="d-dob">Date of birth <span class="req">*</span></label><input id="d-dob" name="date_of_birth" type="date" required autocomplete="bday"></div>
+            <div data-sensitive>
+              <label for="d-ssn">Social Security number <span class="req">*</span></label>
+              <div class="ssn-wrap">
+                <input id="d-ssn" name="ssn" type="password" required inputmode="numeric" autocomplete="off" maxlength="11" placeholder="000-00-0000" pattern="\d{3}-\d{2}-\d{4}">
+                <button type="button" class="ssn-toggle" aria-controls="d-ssn" aria-pressed="false">Show</button>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset data-sensitive>
+          <legend>Driver's License</legend>
+          <label class="upload" for="d-license">
+            <input id="d-license" name="drivers_license" type="file" accept="image/*,.pdf" required>
+            <span class="upload__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg></span>
+            <span class="upload__text"><strong>Upload a photo of your driver's license <span class="req">*</span></strong><span class="upload__hint">Tap to take a photo or choose a file. JPG, PNG or PDF, up to 10 MB.</span></span>
+          </label>
+          <p class="upload__name" aria-live="polite"></p>
+        </fieldset>
+        <label class="consent"><input type="checkbox" id="d-consent" required> I certify this information is true and complete, and I agree to be contacted by Jacobs Equipment and Supplies Inc. about my application. See our <a href="privacy.html">Privacy Policy</a>.</label>
+        <p class="form-error" role="alert"></p>
+        <p style="margin-top:22px"><button class="btn btn--gold btn--lg" type="submit">Continue →</button></p>
+        <p class="form-note">Next, you'll be taken to Tenstreet to complete your full driver application. Questions? Call <a data-site="phone" href="#"></a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
